@@ -1,3 +1,6 @@
+# This game is developed by: Shrihaan, 2026
+
+
 import os
 import random
 import time
