@@ -1,0 +1,8 @@
+# Built game, can be rebuilt from the source
+*.exe
+
+# Python and PyInstaller leftovers
+__pycache__/
+build/
+dist/
+*.spec
